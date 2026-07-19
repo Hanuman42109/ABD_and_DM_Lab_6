@@ -22,7 +22,7 @@ For example, a title labeled `"Comedy, Documentary"` becomes the transaction
 `{Comedy, Documentary}`. This preserves the spirit of association rule mining
 (finding items that frequently co-occur) using the real structure of the data.
 
-An alternative was considered — using `cast_and_crew` (actors/directors) as the items, to mine "who frequently collaborates with whom." This was rejected: the sample contains 13,146 distinct people across only 1,401 titles, and the vast majority appear in exactly one title, making cross-title co-occurrence far too sparse to yield meaningful rules at this sample size. Genres (only 25 distinct values, ~1.7 per title, 926 titles with 2+ genres) were the tractable and meaningful choice.
+An alternative was considered - using `cast_and_crew` (actors/directors) as the items, to mine "who frequently collaborates with whom." This was rejected: the sample contains 13,146 distinct people across only 1,401 titles, and the vast majority appear in exactly one title, making cross-title co-occurrence far too sparse to yield meaningful rules at this sample size. Genres (only 25 distinct values, ~1.7 per title, 926 titles with 2+ genres) were the tractable and meaningful choice.
 
 ## Note
 
