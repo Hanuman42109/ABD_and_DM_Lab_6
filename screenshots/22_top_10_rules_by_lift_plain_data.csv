@@ -1,0 +1,4 @@
+antecedents_str,consequents_str,support,confidence,lift
+Biography,Documentary,0.0212,0.7568,3.3373
+Romance,Drama,0.0446,0.5268,1.4108
+Crime,Drama,0.028,0.4066,1.0889
